@@ -1,0 +1,21 @@
+== Ringkasan (polimorfisme) ==
+BK-001 · Dasar HTML · Fisik · Maksimal 7 hari
+BK-002 · Dasar JavaScript · Digital · Maksimal 3 hari
+
+== Validasi kode (static) ==
+BK-001 valid? true
+ABC valid? false
+
+== Pengembalian buku yang tersedia ==
+BK-001 belum dipinjam.
+
+== Pinjam dua kali ==
+BK-001 berhasil dipinjam.
+BK-001 sudah dipinjam.
+
+== Kembalikan lalu pinjam lagi ==
+BK-001 berhasil dikembalikan.
+BK-001 berhasil dipinjam.
+
+== Prototype ==
+Method publik dibagi lewat prototype: true

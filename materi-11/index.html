@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checklist Workshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Checklist Workshop</h1>
+    <form id="form-item" novalidate>
+      <label for="judul" class="sr-only">Judul item</label>
+      <input id="judul" type="text" placeholder="Input judul" autocomplete="off">
+      <button type="submit">Tambah</button>
+    </form>
+    <p id="galat" class="galat" role="alert" hidden></p>
+    <ul id="daftar"></ul>
+    <p id="kosong">Belum ada item. Tambahkan persiapan workshop.</p>
+    <p id="jumlah" aria-live="polite">0 item aktif</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

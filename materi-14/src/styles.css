@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f1f5f9; color: #1e293b; }
+.app { max-width: 560px; margin: 2rem auto; padding: 1.5rem; background: #fff; border-radius: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+h1 { margin-top: 0; font-size: 1.5rem; }
+button { padding: .5rem .9rem; border: 0; border-radius: .5rem; background: #2563eb; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+input, select { padding: .5rem .7rem; border: 1px solid #94a3b8; border-radius: .5rem; font-size: 1rem; }
+.baris { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: .75rem 0; }
+.kartu { border: 1px solid #cbd5e1; border-radius: .75rem; padding: 1rem; flex: 1; min-width: 200px; }
+.galat { color: #b91c1c; margin: .25rem 0; }
+.diam { color: #64748b; font-style: italic; }
+ul { list-style: none; padding: 0; }
+li { display: flex; gap: .5rem; align-items: center; padding: .5rem 0; border-bottom: 1px solid #e2e8f0; }
+li .isi { flex: 1; }
+li.selesai .isi { text-decoration: line-through; color: #64748b; }
+.gelap { background: #0f172a; color: #e2e8f0; }
+.gelap .app { background: #1e293b; }
+.gelap input, .gelap select { background: #334155; color: #e2e8f0; border-color: #64748b; }
+.gelap li { border-color: #334155; }

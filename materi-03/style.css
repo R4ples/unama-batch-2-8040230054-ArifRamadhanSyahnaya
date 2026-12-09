@@ -1,0 +1,58 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.kontainer { width: 90%; max-width: 420px; margin: 2rem auto; }
+
+.kartu {
+  position: relative;               /* acuan untuk label absolute */
+  background: #fff;
+  padding: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .08);
+}
+
+.kartu .label {                      /* selector descendant */
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #2563eb;
+  color: #fff;
+  font-size: .75rem;
+  padding: .25rem .75rem;
+  border-radius: 999px;
+}
+
+.foto { display: block; width: 8rem; height: 8rem; margin: 0 auto 1rem; border-radius: 50%; object-fit: cover; }
+.nama { margin: 0; font-size: 1.5rem; text-align: center; }
+.keahlian { text-align: center; color: #4b5563; margin: .25rem 0 1rem; }
+
+.bio {
+  max-height: 7.5rem;
+  overflow: auto;
+  padding: .5rem .75rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: .5rem;
+}
+.bio p { margin: 0 0 .5rem; }
+
+.tautan { display: flex; gap: .75rem; margin-top: 1rem; }
+.btn {
+  flex: 1;
+  display: inline-block;
+  text-align: center;
+  padding: .6rem 1rem;
+  border: 2px solid #2563eb;
+  border-radius: .5rem;
+  color: #2563eb;
+  text-decoration: none;
+}
+.btn-utama { background: #2563eb; color: #fff; }

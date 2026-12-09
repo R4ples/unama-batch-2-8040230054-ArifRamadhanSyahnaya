@@ -1,0 +1,4 @@
+[
+  { "id": 1, "nama": "Andi Pratama", "email": "andi@example.com", "kategori": "Teman" },
+  { "id": 2, "nama": "Dinda Putri", "email": "dinda@example.com", "kategori": "Kampus" }
+]

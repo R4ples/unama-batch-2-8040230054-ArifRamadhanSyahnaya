@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+/* Dark mode berbasis class: tambahkan class "dark" pada <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Token warna */
+@theme {
+  --color-brand: #4f46e5;
+  --color-brand-dark: #3730a3;
+}

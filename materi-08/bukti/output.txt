@@ -1,0 +1,19 @@
+== Skenario 1: pesan 2 tiket A ==
+Sesi A — 2 tiket dipesan. Sisa 3.
+Sesi A — Sisa 3.
+Sesi B — Sisa 3.
+
+== Skenario 2: pesan 4 tiket A (melebihi sisa) ==
+Sesi A — Pemesanan 4 tiket ditolak. Sisa 3.
+Sesi A — Sisa 3.
+
+== Skenario 3: jumlah tidak valid ==
+Sesi A — Jumlah 0 ditolak (harus bilangan bulat positif). Sisa 3.
+Sesi A — Jumlah 1.5 ditolak (harus bilangan bulat positif). Sisa 3.
+
+== Demo this ==
+this.nama dari sesiB.namaSesi(): B
+
+== Skenario 4: demo hoisting ==
+Declaration sebelum definisi: berhasil dipanggil (hoisted)
+Hoisting — declaration berhasil; expression menghasilkan ReferenceError.

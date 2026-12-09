@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Web Dasar</title>
+</head>
+<body>
+  <header>
+    <h1>Workshop Web Dasar</h1>
+    <nav>
+      <a href="#jadwal">Jadwal</a> |
+      <a href="#media">Media</a> |
+      <a href="#daftar">Pendaftaran</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="jadwal">
+      <h2>Jadwal</h2>
+      <table border="1" cellpadding="6">
+        <caption>Jadwal sesi workshop</caption>
+        <thead>
+          <tr><th scope="col">Jam</th><th scope="col">Materi</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>09.00</td><td>HTML</td></tr>
+          <tr><td>10.00</td><td>CSS</td></tr>
+          <tr><td>11.00</td><td>Praktik</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="media">
+      <h2>Media</h2>
+      <p>Audio pengantar:</p>
+      <audio controls src="assets/intro.wav">Browser Anda tidak mendukung audio.</audio>
+      <p>Video pengantar:</p>
+      <video controls width="360">
+        <source src="assets/demo.mp4" type="video/mp4">
+        <source src="assets/demo.webm" type="video/webm">
+        Browser Anda tidak mendukung video.
+      </video>
+    </section>
+
+    <section id="daftar">
+      <h2>Pendaftaran</h2>
+      <form action="terima-kasih.html" method="get">
+        <p>
+          <label for="nama">Nama</label><br>
+          <input type="text" id="nama" name="nama" required minlength="3">
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="kelas">Kelas</label><br>
+          <select id="kelas" name="kelas" required>
+            <option value="">-- Pilih kelas --</option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JavaScript</option>
+          </select>
+        </p>
+        <fieldset>
+          <legend>Tipe peserta</legend>
+          <input type="radio" id="mhs" name="tipe" value="mahasiswa" required>
+          <label for="mhs">Mahasiswa</label>
+          <input type="radio" id="umum" name="tipe" value="umum">
+          <label for="umum">Umum</label>
+        </fieldset>
+        <p>
+          <input type="checkbox" id="setuju" name="setuju" value="ya" required>
+          <label for="setuju">Saya menyetujui ketentuan workshop</label>
+        </p>
+        <button type="submit">Daftar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Workshop Web Dasar</p>
+  </footer>
+</body>
+</html>

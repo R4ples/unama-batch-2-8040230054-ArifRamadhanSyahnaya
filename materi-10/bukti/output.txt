@@ -1,0 +1,50 @@
+$ node pengguna.js 1
+[callback] mulai
+[callback] selesai didaftarkan (urutan: ini tampil lebih dulu)
+[promise] Promise resolve
+[promise] finally
+[callback] dijalankan setelah 50 ms
+[promise] Promise reject
+[promise] finally
+
+Memuat pengguna 1...
+Nama: Andi Pratama
+Email: andi@example.com
+Pencarian selesai.
+
+$ node pengguna.js 9999
+[callback] mulai
+[callback] selesai didaftarkan (urutan: ini tampil lebih dulu)
+[promise] Promise resolve
+[promise] finally
+[callback] dijalankan setelah 50 ms
+[promise] Promise reject
+[promise] finally
+
+Memuat pengguna 9999...
+Pengguna tidak ditemukan.
+Pencarian selesai.
+
+$ node pengguna.js abc
+[callback] mulai
+[callback] selesai didaftarkan (urutan: ini tampil lebih dulu)
+[promise] Promise resolve
+[promise] finally
+[callback] dijalankan setelah 50 ms
+[promise] Promise reject
+[promise] finally
+
+ID tidak valid. Masukkan bilangan bulat positif, contoh: node pengguna.js 1
+
+$ MODE=gagal node pengguna.js 1
+[callback] mulai
+[callback] selesai didaftarkan (urutan: ini tampil lebih dulu)
+[promise] Promise resolve
+[promise] finally
+[callback] dijalankan setelah 50 ms
+[promise] Promise reject
+[promise] finally
+
+Memuat pengguna 1...
+Terjadi gangguan request: fetch failed: jaringan terputus
+Pencarian selesai.
