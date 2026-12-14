@@ -25,11 +25,6 @@ Buka README di folder materi, kerjakan source sesuai brief, lalu bandingkan hasi
 | materi-13 | React hooks dan rendering | [Buka README](materi-13/README.md) |
 | materi-14 | React pengelolaan data dan state | [Buka README](materi-14/README.md) |
 
-## Pengumpulan
-
-Kumpulkan **satu repositori Git atau satu file ZIP** berisi 14 folder tugas, dengan nama `unama-batch-2-nim-nama` (contoh: `unama-batch-2-23100123-andi`). Folder `node_modules/` dan `dist/` tidak dikumpulkan.
-
-Untuk materi 05–06 dan 12–14 jalankan `npm ci` terlebih dahulu di folder tugas.
 
 ## Materi 01 — Profil Mahasiswa
 
