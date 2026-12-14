@@ -1,10 +1,10 @@
-# Template Pengumpulan Praktik UNAMA Batch 2
+# Pengumpulan Praktik UNAMA Batch 2
 
-Nama: [Arif-Ramadhan-Syahnaya]
+Nama: Arif-Ramadhan-Syahnaya
 
-NIM: [8040230054]
+NIM: 8040230054
 
-Jurusan: [Sistem-Informasi]
+Jurusan: Sistem-Informasi
 
 Buka README di folder materi, kerjakan source sesuai brief, lalu bandingkan hasil dengan contoh output. Folder bukti diisi setelah menjalankan pengujian.
 
